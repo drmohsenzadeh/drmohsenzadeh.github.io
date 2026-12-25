@@ -433,3 +433,7 @@ h3 {
     margin-top: 14px;
   }
 }
+.hero-description {
+  text-align: justify;
+  text-justify: inter-word;
+}
