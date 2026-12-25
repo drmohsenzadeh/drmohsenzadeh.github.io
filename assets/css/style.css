@@ -349,3 +349,85 @@ h3 {
     gap: 4px;
   }
 }
+
+/* =================================
+   بازطراحی بنر اصلی صفحه اول
+================================= */
+
+.hero {
+  display: block;
+  padding: 0 0 64px;
+  background: linear-gradient(135deg, #fff 0%, #f5f2e9 100%);
+}
+
+/* حذف کادر و فضای سفید اضافی */
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  line-height: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* نمایش تصویر با ابعاد و نسبت واقعی */
+.hero-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  object-fit: initial;
+  object-position: center;
+  border-radius: 0;
+}
+
+/* معرفی دکتر زیر بنر */
+.hero-copy {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 38px 20px 0;
+  text-align: center;
+}
+
+.hero-copy .eyebrow {
+  margin-bottom: 8px;
+}
+
+.hero-copy h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 900;
+  margin: 0 0 8px;
+  color: var(--navy);
+}
+
+.hero-copy .hero-subtitle {
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.hero-copy .hero-description {
+  max-width: 780px;
+  margin: 0 auto 24px;
+  line-height: 2.2;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-bottom: 42px;
+  }
+
+  .hero-copy {
+    padding: 28px 14px 0;
+  }
+
+  .hero-copy h1 {
+    font-size: 34px;
+  }
+
+  .hero-copy .hero-subtitle {
+    font-size: 19px;
+  }
+}
