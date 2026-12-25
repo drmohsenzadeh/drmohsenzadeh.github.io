@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="تصویر نمادین دندان (جایگزین موقت)">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9eef6"/>
+    </linearGradient>
+  </defs>
+  <!-- سایه -->
+  <ellipse cx="100" cy="212" rx="52" ry="6" fill="#0b1f3a" opacity=".08"/>
+  <!-- بدنه‌ی دندان -->
+  <path d="M100 34C82 14 42 14 36 54c-4 26 14 44 18 74 4 32 2 70 20 72 14 2 14-36 26-36s12 38 26 36c18-2 16-40 20-72 4-30 22-48 18-74-6-40-46-40-64-20z"
+        fill="url(#t)" stroke="#0b1f3a" stroke-width="6" stroke-linejoin="round"/>
+  <!-- برق -->
+  <path d="M62 44c6-8 18-10 26-6" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <!-- چشم‌ها -->
+  <circle cx="78" cy="84" r="6" fill="#0b1f3a"/>
+  <circle cx="122" cy="84" r="6" fill="#0b1f3a"/>
+  <circle cx="80" cy="82" r="2" fill="#fff"/>
+  <circle cx="124" cy="82" r="2" fill="#fff"/>
+  <!-- گونه‌ها -->
+  <circle cx="64" cy="102" r="7" fill="#e6c77a" opacity=".55"/>
+  <circle cx="136" cy="102" r="7" fill="#e6c77a" opacity=".55"/>
+  <!-- لبخند -->
+  <path d="M84 104c6 10 26 10 32 0" fill="none" stroke="#0b1f3a" stroke-width="5" stroke-linecap="round"/>
+  <!-- ستاره‌های طلایی -->
+  <path d="M164 36l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#c39a43"/>
+  <path d="M32 120l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#e6c77a"/>
+</svg>
